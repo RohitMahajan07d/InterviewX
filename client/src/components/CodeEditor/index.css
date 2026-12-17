@@ -1,0 +1,7 @@
+.code-editor-wrapper {
+  overflow: hidden;
+  border: 1px solid #e8e6ef;
+  border-radius: 14px;
+  background: #fcfbfe;
+  box-shadow: 0 7px 20px rgba(37, 31, 83, 0.045);
+}

@@ -1,0 +1,10 @@
+.company-bookmarks-page > .company-back-link { margin-bottom: 18px; }
+.bookmark-card-actions { display: flex; flex: 0 0 auto; flex-wrap: wrap; gap: 8px; }
+.bookmark-card-actions .company-button { min-height: 36px; padding: 0 11px; font-size: 10px; }
+.bookmark-practiced-tag { display: inline-flex; align-items: center; gap: 5px; border-radius: 999px; padding: 4px 8px; color: #147c5d; background: #e8f9f0; font-size: 9px; font-weight: 800; }
+:root[data-theme='dark'] .bookmark-practiced-tag { color: #8be0bd; background: #24463f; }
+
+@media (max-width: 700px) {
+  .bookmark-card-actions { width: 100%; }
+  .bookmark-card-actions .company-button { flex: 1; }
+}

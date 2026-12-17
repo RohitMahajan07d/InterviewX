@@ -1,0 +1,86 @@
+.voice-recorder {
+  display: flex;
+  width: 100%;
+  min-height: 184px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 1px dashed #dcd5f5;
+  border-radius: 16px;
+  padding: 18px;
+  background: linear-gradient(140deg, #fcfbff, #f8f6ff);
+}
+
+.vr-record-btn,
+.vr-stop-btn,
+.vr-rerecord-btn,
+.vr-submit-btn {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 11px;
+  padding: 0 15px;
+  font-size: 11px;
+  font-weight: 800;
+  transition: transform 150ms ease, box-shadow 150ms ease, background 150ms ease;
+}
+
+.vr-record-btn,
+.vr-submit-btn { border: 0; color: #fff; background: #7455f6; box-shadow: 0 7px 16px rgba(116, 85, 246, 0.2); }
+.vr-record-btn:hover,
+.vr-submit-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 19px rgba(116, 85, 246, 0.27); }
+.vr-record-btn-disabled,
+.vr-submit-btn-disabled,
+.vr-rerecord-btn-disabled { opacity: 0.48; }
+.vr-record-btn:focus-visible,
+.vr-stop-btn:focus-visible,
+.vr-rerecord-btn:focus-visible,
+.vr-submit-btn:focus-visible { outline: 3px solid rgba(116, 85, 246, 0.4); outline-offset: 3px; }
+.vr-btn-icon { font-size: 14px; }
+
+.vr-recording-area { display: flex; width: 100%; flex-direction: column; align-items: center; gap: 11px; }
+.vr-recording-status { display: flex; align-items: center; gap: 7px; }
+.vr-record-dot { color: #e85d6b; font-size: 16px; animation: pulse 1.1s ease-in-out infinite; }
+.vr-status-text { color: #d84f60; font-size: 11px; font-weight: 800; }
+.vr-timer { color: #666378; font-size: 10px; font-variant-numeric: tabular-nums; }
+.vr-stop-btn { border: 0; color: #fff; background: #e76572; }
+.vr-stop-btn:hover { background: #d85060; }
+
+.vr-ready-state,
+.vr-state-block,
+.vr-preview { display: flex; width: 100%; flex-direction: column; align-items: center; gap: 9px; }
+.vr-state-label { color: #269570; font-size: 10px; font-weight: 800; }
+.vr-state-title { color: #454258; font-size: 12px; font-weight: 800; text-align: center; }
+.vr-state-copy { max-width: 430px; margin: 0; color: #89869c; font-size: 10px; line-height: 1.55; text-align: center; }
+.vr-waiting-state { max-width: 440px; }
+.vr-processing-state { min-height: 120px; justify-content: center; }
+.vr-submitted-state { min-height: 120px; justify-content: center; }
+.vr-submitted-icon { color: #1c9a70; font-size: 24px; }
+.vr-error-state { min-height: 120px; justify-content: center; }
+.vr-error-state .vr-state-title { color: #c94d5e; }
+.vr-error-state .vr-state-copy { color: #9c6670; }
+.vr-spinner {
+  width: 24px;
+  height: 24px;
+  border: 3px solid #e8e4ff;
+  border-right-color: #7455f6;
+  border-radius: 50%;
+  animation: spin 850ms linear infinite;
+}
+.vr-preview { gap: 9px; }
+.vr-preview-label { margin: 0; color: #646176; font-size: 10px; font-weight: 700; }
+.vr-audio-player { width: min(100%, 400px); height: 38px; }
+.vr-preview-duration { margin: 0; color: #9693a6; font-size: 9px; }
+.vr-preview-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.vr-rerecord-btn { border: 1px solid #e1dcf0; color: #6b6680; background: #fff; }
+.vr-rerecord-btn:hover { background: #f7f5fc; }
+
+@media (max-width: 420px) {
+  .voice-recorder { min-height: 158px; padding: 12px; }
+  .vr-preview-actions { width: 100%; }
+  .vr-rerecord-btn,
+  .vr-submit-btn { flex: 1; padding: 0 9px; font-size: 10px; }
+}

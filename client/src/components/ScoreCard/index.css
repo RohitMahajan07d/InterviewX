@@ -1,0 +1,51 @@
+.score-card {
+  border: 1px solid #eeedf4;
+  border-radius: 15px;
+  padding: 15px;
+  background: #fff;
+  box-shadow: 0 7px 20px rgba(37, 31, 83, 0.045);
+}
+
+.score-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 9px;
+  margin-bottom: 10px;
+}
+
+.score-card-label {
+  color: #777488;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.score-card-value {
+  flex: 0 0 auto;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.score-bar-track {
+  width: 100%;
+  height: 7px;
+  overflow: hidden;
+  margin-bottom: 10px;
+  border-radius: 99px;
+  background: #f0eef5;
+}
+
+.score-bar-fill {
+  height: 100%;
+  border-radius: inherit;
+  transition: width 450ms ease;
+}
+
+.score-card-comment {
+  margin: 0;
+  color: #9290a3;
+  font-size: 10px;
+  line-height: 1.6;
+}
