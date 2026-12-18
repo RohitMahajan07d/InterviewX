@@ -57,7 +57,8 @@
 
 ### Home Page
 
-<!-- Add your latest home page screenshot here -->
+<img width="949" height="414" alt="image" src="https://github.com/user-attachments/assets/0f847536-6657-4e32-9a6e-61d54bcf974a" />
+
 
 ### Dashboard
 
