@@ -62,23 +62,28 @@
 
 ### Dashboard
 
-<!-- Add your latest dashboard screenshot here -->
+<img width="944" height="414" alt="image" src="https://github.com/user-attachments/assets/3f76172f-c8cc-4d47-afc2-4c7abdc0db76" />
+
 
 ### AI Interview Page
 
-<!-- Add your latest interview page screenshot here -->
+<img width="950" height="412" alt="image" src="https://github.com/user-attachments/assets/32172b48-56f6-4bee-acfe-d7889f45abee" />
+
 
 ### Company Preparation Hub
 
-<!-- Add your company preparation screenshot here -->
+<img width="948" height="414" alt="image" src="https://github.com/user-attachments/assets/ab461fc3-71d7-4d0a-83e6-0cac4af3196e" />
+
 
 ### AI Preparation Planner
 
-<!-- Add your preparation planner screenshot here -->
+<img width="937" height="413" alt="image" src="https://github.com/user-attachments/assets/a36af0cd-5674-412f-91a7-457cce11e37e" />
+
 
 ### Performance Analytics
 
-<!-- Add your latest analytics screenshot here -->
+<img width="948" height="413" alt="image" src="https://github.com/user-attachments/assets/6f322f4c-1604-4bbb-adb0-29bb208f81da" />
+
 
 ---
 
