@@ -1,19 +1,27 @@
 # 🚀 InterviewX
 
-AI-powered mock interview platform featuring resume analysis, voice-based interviews, live coding challenges, and intelligent real-time feedback analytics.
+**InterviewX** is an AI-powered mock interview and interview preparation platform designed to help students and job seekers improve their technical interview skills through intelligent AI interviews, voice interaction, personalized feedback, and structured preparation roadmaps.
+
+🌐 **Live Demo:** https://interview-x-six.vercel.app
 
 ---
 
 ## ✨ Features
 
-- 🎤 AI-powered mock interviews
-- 📄 Resume-based question generation
-- 🧠 Intelligent AI feedback system
-- 💻 Live coding challenges
-- 🔊 Voice-based interview interaction
-- 📊 Performance analytics dashboard
-- 🕘 Interview history tracking
-- 👨‍💻 Multi-role interview support
+- 🎤 **AI-Powered Mock Interviews** – Practice realistic interviews with AI-generated questions.
+- 📄 **Resume-Based Interviews** – Generate personalized interview questions based on uploaded resumes.
+- 🔊 **Voice-Based Interview Interaction** – Experience AI interviewer voice generation and audio interaction.
+- 📝 **Speech-to-Text Transcription** – Convert spoken answers into text for interview evaluation.
+- 🧠 **AI-Powered Feedback** – Receive intelligent feedback and suggestions to improve your answers.
+- 💻 **Live Coding Challenges** – Practice coding during technical interview sessions.
+- 🏢 **Company Preparation Hub** – Prepare for interviews with company-specific questions and resources.
+- 📚 **Question Library** – Explore curated interview questions across different categories and rounds.
+- 🗺️ **AI Preparation Planner** – Generate structured technology-based learning roadmaps.
+- 📊 **Performance Analytics** – Track interview performance and preparation progress.
+- 🕘 **Interview History** – Access previous interviews and feedback.
+- 👨‍💻 **Multi-Role Interview Support** – Prepare for different technical roles.
+- 🔐 **User Authentication** – Secure registration and login functionality.
+- 🌓 **Responsive UI with Theme Support** – Use the platform across devices with light and dark themes.
 
 ---
 
@@ -22,34 +30,56 @@ AI-powered mock interview platform featuring resume analysis, voice-based interv
 ### Frontend
 - React.js
 - Vite
+- JavaScript
 - CSS
 
 ### Backend
 - Node.js
 - Express.js
-- MongoDB
+- MongoDB Atlas
+- Mongoose
+- JWT Authentication
 
 ### AI & APIs
-- Gemini AI
-- AssemblyAI
-- Murf AI
+- Google Gemini AI
+- AssemblyAI – Speech-to-Text
+- Murf AI – AI Voice Generation
+
+### Deployment & Tools
+- Vercel – Frontend Deployment
+- Render – Backend Deployment
+- Git & GitHub
+- VS Code
 
 ---
 
 ## 📸 Screenshots
 
 ### Home Page
-<img width="941" height="450" alt="Screenshot 2026-05-26 180846" src="https://github.com/user-attachments/assets/24fae1ff-0e01-4a1c-a0c9-ec4bcc82f80a" />
 
+<!-- Add your latest home page screenshot here -->
 
-### Interview Page
-<img width="1897" height="899" alt="Screenshot 2026-05-26 185524" src="https://github.com/user-attachments/assets/a7f53c21-ab07-4436-aaf2-6ac618a6e348" />
+### Dashboard
 
+<!-- Add your latest dashboard screenshot here -->
 
-### Feedback Dashboard
-<img width="1904" height="1077" alt="Screenshot 2026-05-26 190444" src="https://github.com/user-attachments/assets/65f8146c-ebc4-48f3-99af-4363d925c0f7" />
-<img width="1895" height="1079" alt="Screenshot 2026-05-26 190507" src="https://github.com/user-attachments/assets/fdad4876-af49-448d-8201-8104eff3a453" />
+### AI Interview Page
 
+<!-- Add your latest interview page screenshot here -->
+
+### Company Preparation Hub
+
+<!-- Add your company preparation screenshot here -->
+
+### AI Preparation Planner
+
+<!-- Add your preparation planner screenshot here -->
+
+### Performance Analytics
+
+<!-- Add your latest analytics screenshot here -->
+
+---
 
 ## ⚙️ Installation
 
@@ -57,16 +87,7 @@ AI-powered mock interview platform featuring resume analysis, voice-based interv
 
 ```bash
 git clone https://github.com/RohitMahajan07d/InterviewX.git
-```
-
----
-
-### Frontend Setup
-
-```bash
-cd client
-npm install
-npm run dev
+cd InterviewX
 ```
 
 ---
@@ -76,20 +97,70 @@ npm run dev
 ```bash
 cd server
 npm install
+```
+
+Create a `.env` file inside the `server` directory and configure the required environment variables.
+
+```env
+PORT=5000
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
+GEMINI_API_KEY=your_gemini_api_key
+ASSEMBLYAI_API_KEY=your_assemblyai_api_key
+MURF_API_KEY=your_murf_api_key
+CLIENT_URL=http://localhost:5173
+```
+
+Start the backend:
+
+```bash
 npm start
 ```
 
 ---
 
+### Frontend Setup
+
+Open another terminal:
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+Open the local development URL provided by Vite.
+
+---
+
+## 🌐 Live Deployment
+
+- **Frontend:** https://interview-x-six.vercel.app
+- **Backend:** https://interviewx-api-fczq.onrender.com
+
+---
+
 ## 🚀 Future Improvements
 
-- AI emotion detection
-- Video interview support
-- Company-specific interview modes
-- AI career recommendations
+- 🎥 AI-powered video interview support
+- 😊 AI-based emotion and expression analysis
+- 🎯 Advanced company-specific interview modes
+- 🤖 Personalized AI career recommendations
+- 📈 Advanced interview performance insights
+- 👥 Improved multi-user experience and scalability
 
 ---
 
 ## 👨‍💻 Author
 
-Rohit Mahajan
+**Rohit Mahajan**
+
+- GitHub: https://github.com/RohitMahajan07d
+- Project: [InterviewX](https://github.com/RohitMahajan07d/InterviewX)
+- Live Demo: https://interview-x-six.vercel.app
+
+---
+
+⭐ If you find InterviewX useful, consider giving this repository a star!
+
+**Built with passion to make interview preparation smarter and more accessible.**
